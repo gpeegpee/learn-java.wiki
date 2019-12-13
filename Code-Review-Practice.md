@@ -11,3 +11,5 @@
 * Test로 scope을 확장하는 경우 VisibleForTesting 사용
 
 * Lint suppresss 보다는 RequiresApi 사용가능한 방향으로 변경
+
+* Kotlin에서는 isNullOrEmpty()로 Null/Empty 둘다 가능
