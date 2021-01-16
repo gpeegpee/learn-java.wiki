@@ -12,3 +12,9 @@ class MainActivity : AppCompatActivity()
 2021-01-16 23:12:08.596 4696-4696/com.github.javaexam I/Test: name:com.github.javaexam.MainActivity
 2021-01-16 23:12:08.596 4696-4696/com.github.javaexam I/Test: packageName:com.github.javaexam
 2021-01-16 23:12:08.596 4696-4696/com.github.javaexam I/Test: localClassName:MainActivity
+
+2021-01-16 23:16:25.345 5095-5095/com.github.javaexam I/Test: canonicalName:com.github.javaexam.MainActivity.inclass
+2021-01-16 23:16:25.345 5095-5095/com.github.javaexam I/Test: simpleName:inclass
+2021-01-16 23:16:25.345 5095-5095/com.github.javaexam I/Test: declaringClass:class com.github.javaexam.MainActivity
+2021-01-16 23:16:25.345 5095-5095/com.github.javaexam I/Test: enclosingClass:class com.github.javaexam.MainActivity
+2021-01-16 23:16:25.345 5095-5095/com.github.javaexam I/Test: name:com.github.javaexam.MainActivity$inclass
