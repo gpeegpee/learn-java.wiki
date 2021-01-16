@@ -1,5 +1,5 @@
 ## class name이 proguard로 난독화 되는 경우
-* this.name for kotlin
+* Use packageName + "." + localClassName for kotlin
 
 package com.github.javaexam
 class MainActivity : AppCompatActivity()
